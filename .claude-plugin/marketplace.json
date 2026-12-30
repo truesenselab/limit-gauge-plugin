@@ -1,0 +1,11 @@
+{
+  "name": "truesenselab",
+  "description": "Claude Code plugins by TrueSenseLab, maker of Garmin watch apps.",
+  "owner": { "name": "TrueSenseLab", "url": "https://truesenselab.com" },
+  "plugins": [{
+    "name": "limit-gauge",
+    "source": "./",
+    "category": "productivity",
+    "tags": ["garmin", "smartwatch", "usage-limits", "claude-code-usage", "rate-limits"]
+  }]
+}

@@ -2,7 +2,7 @@
 
 A free Claude Code plugin that brings your plan's usage limits to a Garmin watch, in the Limit Gauge app or on the watch face Limit Gauge Face: the 5-hour session, the weekly limits and when they reset. There is no cookie, token or API key to paste. It asks your own Claude Code.
 
-**Free in the Connect IQ store:** [Limit Gauge](https://apps.garmin.com/apps/6a7a6904-f735-4e9d-97d8-ccef38325e92) (app) and [Limit Gauge Face](https://apps.garmin.com/apps/df2dc4b8-6ca9-49f6-9c4c-d203a8f77c82) (watch face).
+**Free in the Connect IQ store:** [Limit Gauge](https://truesenselab.com/go/limit-gauge?from=plugin) (app) and [Limit Gauge Face](https://truesenselab.com/go/limit-gauge-face?from=plugin) (watch face).
 
 ![Limit Gauge on a Garmin watch: 82% of the Claude Code session used, with the time until the reset and the time it runs out](images/session.png)
 
@@ -41,7 +41,9 @@ claude plugin marketplace add truesenselab/limit-gauge-plugin && claude plugin i
 3. In Claude Code, type `/limit-gauge:pair` and the code, for example `/limit-gauge:pair 7K2P-9XQ4`. Claude says that it is paired, and the watch shows your session within a minute.
 4. Add the glance: open your glances, then Edit › Add › Limit Gauge. Menu names differ a little by model.
 
-**Coming too: the watch face [Limit Gauge Face](https://truesenselab.com/limit-gauge#face).** It shows the same limits beside the time and pairs in the same way, with the code it shows. On watches with Connect IQ 4.2 or newer it uses the pairing of the Limit Gauge app and needs no code.
+![The watch face Limit Gauge Face: the time, 62% of the Claude Code session used and when it resets](images/face.jpg)
+
+**Prefer it on the watch face? [Limit Gauge Face](https://truesenselab.com/limit-gauge#face) is free in the store too.** It shows the same limits beside the time and pairs in the same way, with the code it shows. On watches with Connect IQ 4.2 or newer it uses the pairing of the Limit Gauge app and needs no code.
 
 One computer per watch: pairing a watch with a second computer replaces the first. One computer can feed up to four pairings, for example two watches, or the app and the watch face on an older watch. `/limit-gauge:unpair` ends all of them, `/limit-gauge:unpair others` all but the newest.
 

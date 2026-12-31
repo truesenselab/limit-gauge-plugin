@@ -1,5 +1,5 @@
 ---
-description: Link this computer to the Limit Gauge app on your Garmin watch
+description: Link this computer to Limit Gauge on your Garmin watch, the app or the watch face
 argument-hint: <code on the watch>
 disable-model-invocation: true
 allowed-tools: Bash("${CLAUDE_PLUGIN_ROOT}"/scripts/pair.sh:*)

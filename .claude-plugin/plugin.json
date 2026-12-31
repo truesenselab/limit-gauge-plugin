@@ -1,7 +1,7 @@
 {
   "name": "limit-gauge",
   "displayName": "Limit Gauge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shows your Claude Code usage limits on a Garmin watch: the 5-hour session, the weekly limits and when they reset. Sends nothing until you pair a watch. Never reads your Claude login, prompts or code.",
   "author": { "name": "TrueSenseLab", "url": "https://truesenselab.com" },
   "homepage": "https://truesenselab.com/limit-gauge",
